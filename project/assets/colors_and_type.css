@@ -1,0 +1,284 @@
+/* =====================================================================
+   AEKI Media — Foundation Tokens
+   ---------------------------------------------------------------------
+   Editorial coffee-news design system.
+   Inspired by Sprudge.com layout grammar; brand palette anchored on
+   AEKI navy + coffee brown, on a clean white editorial canvas.
+   ===================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap");
+
+:root {
+  /* ---------- Brand color tokens ---------- */
+  --aeki-navy:        #21245b;   /* primary brand — AEKI logo navy */
+  --aeki-navy-dark:   #181a45;   /* hover / pressed */
+  --aeki-navy-ink:    #0f1130;   /* deepest navy for headings on light bg */
+
+  --coffee-brown:     #a45d47;   /* secondary accent — Sprudge-like editorial accent */
+  --coffee-brown-light: #c47a62; /* lighter brown for hovers + highlights */
+  --coffee-bean:      #3a2818;   /* dark roast — used in dark ad blocks */
+  --coffee-cream:     #f4ede0;   /* warm paper tone */
+
+  --aeki-red:         #e63946;   /* alert / breaking news (from Figma stroke) */
+  --aeki-red-deep:    #dc0000;   /* category tag red */
+
+  /* ---------- Neutrals ---------- */
+  --black:            #18181b;
+  --gray-900:         #202124;   /* Figma primary text */
+  --gray-700:         #3f3f46;
+  --gray-500:         #71717a;
+  --gray-400:         #9ca3af;
+  --gray-300:         #d4d4d8;
+  --gray-200:         #e4e4e7;
+  --gray-100:         #f4f4f9;   /* Figma background */
+  --gray-50:          #fafafa;
+  --white:            #ffffff;
+
+  /* ---------- Semantic foreground / background ---------- */
+  --fg-1:             var(--gray-900);   /* primary body text */
+  --fg-2:             var(--gray-700);   /* secondary text */
+  --fg-3:             var(--gray-500);   /* meta, captions, dates */
+  --fg-inverse:       var(--white);
+  --fg-link:          var(--aeki-navy);
+  --fg-link-hover:    var(--coffee-brown);
+  --fg-accent:        var(--coffee-brown);
+
+  --bg-canvas:        var(--white);     /* main page bg */
+  --bg-soft:          var(--gray-50);   /* cards, widgets */
+  --bg-muted:         var(--gray-100);  /* inset blocks, ad rails */
+  --bg-dark:          var(--coffee-bean);
+  --bg-brand:         var(--aeki-navy);
+
+  /* ---------- Borders ---------- */
+  --border-rule:      1px solid var(--gray-200);  /* hairline rule */
+  --border-strong:    1px solid var(--gray-900);  /* section headers, sprudge-style */
+  --border-input:     1px solid var(--gray-300);
+
+  /* ---------- Type families ---------- */
+  --font-display:     "Playfair Display", "Source Serif Pro", Georgia, serif;
+  --font-body:        "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-condensed:   "Bebas Neue", "Inter", sans-serif; /* logo lockups, all-caps marks */
+  --font-mono:        "JetBrains Mono", "SF Mono", Menlo, monospace;
+
+  /* ---------- Type scale ---------- */
+  --fs-hero:          56px;     /* "Special Projects" mega head */
+  --fs-h1:            38px;     /* hero article title */
+  --fs-h2:            28px;     /* section large head */
+  --fs-h3:            22px;     /* card title (large) */
+  --fs-h4:            18px;     /* card title (default) */
+  --fs-h5:            14px;     /* widget item title */
+  --fs-body:          16px;
+  --fs-body-sm:       14px;
+  --fs-meta:          12px;
+  --fs-eyebrow:       11px;     /* uppercase labels: "Iklan", "PRESENTED BY" */
+  --fs-tiny:          10px;
+
+  --lh-tight:         1.1;
+  --lh-snug:          1.25;
+  --lh-base:          1.5;
+  --lh-loose:         1.6;
+
+  --tracking-eyebrow: 2px;
+  --tracking-tag:     1.5px;
+  --tracking-loose:   3px;
+
+  /* ---------- Spacing scale (4px base) ---------- */
+  --space-1:          4px;
+  --space-2:          8px;
+  --space-3:          12px;
+  --space-4:          16px;
+  --space-5:          20px;
+  --space-6:          24px;
+  --space-8:          32px;
+  --space-10:         40px;
+  --space-12:         48px;
+  --space-16:         64px;
+  --space-20:         80px;
+
+  /* ---------- Radii ---------- */
+  --radius-xs:        2px;     /* tags, eyebrow chips */
+  --radius-sm:        3px;     /* inputs */
+  --radius-md:        4px;     /* cards, ad blocks */
+  --radius-lg:        8px;
+  --radius-pill:      999px;   /* CTAs */
+  --radius-circle:    50%;     /* logo mark */
+
+  /* ---------- Shadows / elevation ---------- */
+  --shadow-card:      0 1px 2px rgba(24,24,27,0.04), 0 2px 8px rgba(24,24,27,0.04);
+  --shadow-hover:     0 4px 16px rgba(24,24,27,0.08);
+  --shadow-pop:       0 12px 32px rgba(24,24,27,0.12);
+  --shadow-inset:     inset 0 0 0 1px var(--gray-200);
+
+  /* ---------- Layout — the Sprudge 3-col grid ---------- */
+  --layout-max:       1280px;
+  --col-sidebar-l:    160px;   /* 160×600 vertical ad rail */
+  --col-main:         720px;   /* article column */
+  --col-sidebar-r:    320px;   /* 300px ad widgets + Inset */
+  --grid-gap:         48px;
+
+  /* ---------- Motion ---------- */
+  --ease-soft:        cubic-bezier(.22,.61,.36,1);
+  --ease-snap:        cubic-bezier(.6,.05,.4,1);
+  --dur-fast:         120ms;
+  --dur-base:         200ms;
+  --dur-soft:         300ms;
+}
+
+/* =====================================================================
+   SEMANTIC ELEMENT STYLES
+   Apply these by adding the class, OR include this stylesheet to get
+   defaults on h1/h2/etc. They mirror the editorial article system.
+   ===================================================================== */
+
+html, body {
+  background: var(--bg-canvas);
+  color: var(--fg-1);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-base);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- Display + headings (serif) ---------- */
+.display, h1.display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--fs-hero);
+  line-height: 0.95;
+  letter-spacing: -2px;
+  color: var(--black);
+}
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-h1);
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: var(--black);
+}
+
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-h2);
+  line-height: 1.2;
+  color: var(--black);
+}
+
+h3, .h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-h3);
+  line-height: 1.25;
+  color: var(--black);
+}
+
+h4, .h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-h4);
+  line-height: 1.3;
+  color: var(--black);
+}
+
+h5, .h5 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-h5);
+  line-height: 1.3;
+  color: var(--black);
+}
+
+/* ---------- Body / paragraph ---------- */
+p, .p {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-loose);
+  color: var(--fg-2);
+}
+
+.lede {                    /* hero excerpt — italic serif lede */
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--fg-2);
+}
+
+/* ---------- Meta ---------- */
+.byline {
+  font-size: var(--fs-meta);
+  color: var(--fg-3);
+  font-style: italic;
+}
+.byline strong { color: var(--fg-1); font-style: normal; font-weight: 600; }
+
+.date { font-style: italic; color: var(--fg-3); font-size: var(--fs-meta); }
+
+/* ---------- Eyebrow / tag / label ---------- */
+.eyebrow {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--fs-eyebrow);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  color: var(--fg-3);
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--fs-tiny);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-tag);
+  background: var(--white);
+  color: var(--aeki-navy);
+  padding: 4px 10px;
+  border-radius: var(--radius-xs);
+}
+
+.tag--news    { background: var(--aeki-red);   color: var(--white); }
+.tag--feature { background: var(--coffee-brown); color: var(--white); }
+.tag--data    { background: var(--aeki-navy); color: var(--white); }
+
+/* ---------- Section header (Sprudge top-rule pattern) ---------- */
+.section-rule {
+  border-top: 2px solid var(--gray-900);
+  padding-top: 12px;
+  margin: var(--space-8) 0 var(--space-6);
+}
+.section-rule h2 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+.section-rule h2::after { content: " ›"; color: var(--gray-500); font-weight: 300; }
+
+/* ---------- Links ---------- */
+a, .link {
+  color: var(--fg-link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--gray-300);
+  transition: color var(--dur-base) var(--ease-soft);
+}
+a:hover { color: var(--fg-link-hover); text-decoration-color: var(--coffee-brown-light); }
+.link--clean { text-decoration: none; }
+
+/* ---------- Code / mono ---------- */
+code, .mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  background: var(--gray-100);
+  padding: 1px 6px;
+  border-radius: var(--radius-xs);
+}
+
+/* ---------- Misc ---------- */
+hr.rule { border: none; border-top: var(--border-rule); margin: var(--space-6) 0; }
+hr.rule--strong { border-top: var(--border-strong); }
+
+::selection { background: var(--aeki-navy); color: var(--white); }
