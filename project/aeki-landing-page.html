@@ -4,7 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AEKI Media — Asosiasi Eksportir Kopi Indonesia</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" fetchpriority="high" href="https://www.aeki-aice.org/wp-content/uploads/2026/01/Gemini_Generated_Image_5v1r465v1r465v1r-scaled-e1767667842852-2048x1423.webp" />
     <style>
       :root {
         --navy: #21245b;
@@ -38,7 +41,7 @@
       }
       .aeki-site {
         font-family:
-          "Inter",
+          "Onest",
           -apple-system,
           BlinkMacSystemFont,
           sans-serif;
@@ -75,7 +78,7 @@
       .aeki-site h3,
       .aeki-site h4,
       .aeki-site h5 {
-        font-family: "Playfair Display", Georgia, serif;
+        font-family: "Onest", sans-serif;
       }
       .aeki-site .container {
         max-width: var(--layout-max);
@@ -128,7 +131,7 @@
         color: rgba(255, 255, 255, 0.6);
       }
       .aeki-site .ad-domain {
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         font-size: 11px;
         text-transform: uppercase;
         letter-spacing: 2px;
@@ -136,7 +139,7 @@
         margin-bottom: 6px;
       }
       .aeki-site .ad-headline {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 26px;
         font-weight: 700;
         line-height: 1.1;
@@ -227,7 +230,7 @@
         display: block;
       }
       .aeki-site .logo-tagline {
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         font-size: 9px;
         color: var(--gray-500);
         text-transform: uppercase;
@@ -245,7 +248,7 @@
         border-radius: 999px;
         font-size: 13px;
         font-weight: 600;
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         transition:
           background 0.2s var(--ease-soft),
           color 0.2s,
@@ -292,7 +295,7 @@
         position: relative;
       }
       .aeki-site .nav-menu a {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 17px;
         font-weight: 500;
         color: var(--black);
@@ -346,7 +349,7 @@
         display: block;
         padding: 10px 18px;
         font-size: 14px;
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         color: var(--gray-900);
         transition:
           background 0.15s,
@@ -440,7 +443,7 @@
         font-weight: 700;
       }
       .aeki-site .search-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 15px;
         color: var(--black);
       }
@@ -481,15 +484,24 @@
       .aeki-site .hero-image {
         width: 100%;
         aspect-ratio: 16/10;
-        background: #3a2818 url("https://www.aeki-aice.org/wp-content/uploads/2026/01/Gemini_Generated_Image_5v1r465v1r465v1r-scaled-e1767667842852-2048x1423.webp") center/cover no-repeat;
+        background-color: #3a2818;
         border-radius: 4px;
         margin-bottom: 24px;
         position: relative;
         overflow: hidden;
       }
+      .aeki-site .hero-image-photo {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
       .aeki-site .hero-image-overlay {
         position: absolute;
         inset: 0;
+        z-index: 1;
         background: linear-gradient(180deg, transparent 50%, rgba(15, 17, 48, 0.55) 100%);
         display: flex;
         align-items: flex-end;
@@ -507,7 +519,7 @@
         border-radius: 2px;
       }
       .aeki-site .hero-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 42px;
         font-weight: 700;
         line-height: 1.1;
@@ -551,7 +563,7 @@
         letter-spacing: 1.5px;
       }
       .aeki-site .hero-excerpt {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-style: italic;
         font-size: 19px;
         line-height: 1.55;
@@ -570,7 +582,7 @@
         margin-bottom: 32px;
       }
       .aeki-site .filter-bar-label {
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         font-size: 11px;
         text-transform: uppercase;
         letter-spacing: 2px;
@@ -616,7 +628,7 @@
         margin-bottom: 24px;
       }
       .aeki-site .section-rule h2 {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 18px;
         font-weight: 600;
       }
@@ -667,6 +679,14 @@
         background-size: cover;
         background-position: center;
       }
+      .aeki-site .article-img-photo {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
       .aeki-site .article-img-glyph {
         position: absolute;
         inset: 0;
@@ -680,7 +700,7 @@
       }
       .aeki-site .card-eyebrow {
         display: inline-block;
-        font-family: "Inter", sans-serif;
+        font-family: "Onest", sans-serif;
         font-size: 10px;
         text-transform: uppercase;
         letter-spacing: 2px;
@@ -689,7 +709,7 @@
         margin-bottom: 6px;
       }
       .aeki-site .card-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 18px;
         font-weight: 600;
         line-height: 1.25;
@@ -743,7 +763,7 @@
         flex: 1;
       }
       .aeki-site .ad-strip-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 18px;
         font-weight: 700;
         line-height: 1.15;
@@ -788,13 +808,56 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-weight: 800;
         color: var(--navy);
         font-size: 22px;
         flex-shrink: 0;
         z-index: 1;
         position: relative;
+        overflow: hidden;
+      }
+      .aeki-site .ad-logo-mark img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      /* Strip-item logo — small chip top-right */
+      .aeki-site .ad-strip-logo {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.95);
+        z-index: 1;
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      }
+      .aeki-site .ad-strip-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      /* Leaderboard logo — circular badge to the left of the headline */
+      .aeki-site .ad-lb-logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.95);
+        flex-shrink: 0;
+        z-index: 1;
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      }
+      .aeki-site .ad-lb-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
       }
 
       /* AD SIDEBAR */
@@ -827,15 +890,22 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-weight: 800;
         color: var(--navy);
         font-size: 22px;
         margin: 8px 0 12px;
         z-index: 1;
+        overflow: hidden;
+      }
+      .aeki-site .ad-sb-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
       }
       .aeki-site .ad-sb-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 20px;
         font-weight: 700;
         line-height: 1.15;
@@ -870,7 +940,7 @@
         background: var(--gray-50);
       }
       .aeki-site .widget-h {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 19px;
         font-weight: 700;
         margin-bottom: 8px;
@@ -942,7 +1012,7 @@
         margin: 0 auto 12px;
       }
       .aeki-site .newsletter-success .succ-msg {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 15px;
         color: var(--black);
         margin-bottom: 8px;
@@ -974,7 +1044,7 @@
         padding-top: 8px;
       }
       .aeki-site .popular-num {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 28px;
         font-weight: 700;
         color: var(--accent);
@@ -986,7 +1056,7 @@
         flex: 1;
       }
       .aeki-site .popular-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 14px;
         font-weight: 600;
         line-height: 1.3;
@@ -1014,13 +1084,13 @@
       }
       .aeki-site .sp-header {
         display: flex;
-        align-items: flex-start;
+        align-items: center;
         gap: 18px;
         margin-bottom: 24px;
       }
       .aeki-site .sp-mark {
-        width: 64px;
-        height: 64px;
+        width: 150px;
+        height: 150px;
         background: #fff;
         border: 1px solid var(--gray-200);
         border-radius: 50%;
@@ -1029,7 +1099,7 @@
         justify-content: center;
         flex-shrink: 0;
         overflow: hidden;
-        padding: 6px;
+        padding: 8px;
       }
       .aeki-site .sp-mark img {
         width: 100%;
@@ -1037,7 +1107,7 @@
         object-fit: contain;
       }
       .aeki-site .sp-title {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 48px;
         font-weight: 900;
         line-height: 0.95;
@@ -1074,7 +1144,7 @@
         font-weight: 700;
       }
       .aeki-site .sp-list a {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 16px;
         color: var(--black);
         text-decoration: underline;
@@ -1097,7 +1167,7 @@
         opacity: 0.5;
       }
       .aeki-site .empty-state h3 {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 22px;
         margin-bottom: 8px;
       }
@@ -1146,7 +1216,7 @@
         margin-bottom: 12px;
       }
       .aeki-site .partners-section h2 {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 36px;
         font-weight: 700;
         color: var(--black);
@@ -1191,7 +1261,7 @@
         background: #fff;
         border-radius: 4px;
         overflow: hidden;
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-weight: 800;
         font-size: 18px;
         color: var(--navy);
@@ -1208,7 +1278,7 @@
         object-fit: contain;
       }
       .aeki-site .partner-name {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 13px;
         font-weight: 600;
         color: var(--black);
@@ -1237,7 +1307,7 @@
         flex-wrap: wrap;
       }
       .aeki-site .footer-nav a {
-        font-family: "Playfair Display", serif;
+        font-family: "Onest", sans-serif;
         font-size: 15px;
         color: var(--black);
         transition: color 0.15s;
@@ -1338,12 +1408,59 @@
         }
       }
       @media (max-width: 780px) {
+        /* Sticky header constrained to 20% of viewport height */
+        .aeki-site .site-header {
+          height: 20vh;
+        }
+        /* 2-row layout: [logo | hamburger] on row 1, [CTA buttons] on row 2 */
+        .aeki-site .header-top {
+          display: grid;
+          grid-template-columns: 1fr auto;
+          grid-template-rows: auto auto;
+          align-content: center;
+          column-gap: 12px;
+          row-gap: 8px;
+          height: 100%;
+          padding-top: 8px;
+          padding-bottom: 8px;
+          min-width: 0;
+        }
         .aeki-site .nav-toggle {
           display: flex;
+          grid-column: 2;
+          grid-row: 1;
+          align-self: center;
         }
+        .aeki-site .site-logo {
+          grid-column: 1;
+          grid-row: 1;
+          justify-self: center;
+          align-items: center;
+        }
+        .aeki-site .site-logo-img {
+          height: 36px;
+          max-width: 180px;
+        }
+        .aeki-site .logo-tagline {
+          display: none;
+        }
+        .aeki-site .header-cta {
+          grid-column: 1 / -1;
+          grid-row: 2;
+          justify-content: center;
+          flex-wrap: nowrap;
+          gap: 8px;
+          min-width: 0;
+        }
+        /* Site nav becomes a dropdown overlay below the sticky header */
         .aeki-site .site-nav {
-          justify-content: flex-start;
-          padding: 10px 16px;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          padding: 0;
+          border-top: none;
+          background: transparent;
         }
         .aeki-site .nav-menu {
           display: none;
@@ -1356,6 +1473,8 @@
         }
         .aeki-site .nav-menu.is-open {
           display: flex;
+          border-top: 1px solid var(--gray-200);
+          box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
         }
         .aeki-site .nav-menu > li {
           width: 100%;
@@ -1366,9 +1485,14 @@
           padding: 12px 16px;
           font-size: 15px;
         }
-        .aeki-site .submenu {
+        /* Reset desktop submenu animation/positioning on mobile, including
+           hover/focus selectors that would otherwise override (higher specificity) */
+        .aeki-site .submenu,
+        .aeki-site .has-submenu:hover .submenu,
+        .aeki-site .has-submenu:focus-within .submenu {
           position: static;
           transform: none;
+          transition: none;
           box-shadow: none;
           border: none;
           border-left: 3px solid var(--gray-200);
@@ -1386,16 +1510,6 @@
       @media (max-width: 720px) {
         .aeki-site .container {
           padding: 0 16px;
-        }
-        .aeki-site .header-top {
-          grid-template-columns: 1fr;
-          gap: 14px;
-        }
-        .aeki-site .site-logo {
-          order: -1;
-        }
-        .aeki-site .header-cta {
-          justify-content: center;
         }
         .aeki-site .grid-3,
         .aeki-site .grid-2,
@@ -1451,6 +1565,8 @@
       <!-- HEADER -->
       <header class="site-header">
         <div class="header-top container">
+          <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+
           <div class="presented-by">
             <div class="presented-by-img">☕</div>
             <div class="presented-by-text">
@@ -1477,7 +1593,6 @@
         </div>
 
         <nav class="site-nav container">
-          <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
           <ul class="nav-menu" id="nav-menu">
             <li><a href="https://www.aeki-aice.org/">Beranda</a></li>
             <li><a href="https://www.aeki-aice.org/biji-kopi-2/">Biji Kopi</a></li>
@@ -1521,6 +1636,7 @@
             <!-- HERO (STATIC PER DESIGN) -->
             <article class="hero-article" onclick="window.location.href = 'https://www.aeki-aice.org/berita-2/'">
               <div class="hero-image">
+                <img class="hero-image-photo" src="https://www.aeki-aice.org/wp-content/uploads/2026/01/Gemini_Generated_Image_5v1r465v1r465v1r-scaled-e1767667842852-2048x1423.webp" alt="Era Emas Rantai Pasok Kopi Indonesia — pemandangan kebun kopi nusantara" fetchpriority="high" loading="eager" decoding="async" />
                 <div class="hero-image-overlay">
                   <span class="hero-tag">Liputan Khusus</span>
                 </div>
@@ -1564,6 +1680,25 @@
 
             <!-- DEFAULT VIEW (sections) -->
             <div id="default-view">
+              <div class="section-rule"><h2>Siaran Pers Industri</h2></div>
+              <div class="grid-2" id="press-grid-1"></div>
+
+              <a href="https://kopi.online" target="_blank" rel="noopener" class="ad-billboard" style="background: linear-gradient(135deg, #21245b 0%, #3d4a8e 100%); color: #fff">
+                <span class="ad-label light">Iklan</span>
+                <div class="ad-logo-mark">KO</div>
+                <div class="ad-bb-text">
+                  <div class="ad-domain" style="color: #a45d47">kopi.online</div>
+                  <h3 class="ad-headline">Marketplace Kopi Nusantara</h3>
+                  <p class="ad-sub">Platform B2B &amp; B2C terlengkap untuk perdagangan kopi</p>
+                </div>
+                <div class="ad-cta-pill" style="background: #a45d47; color: #fff">Mulai Belanja →</div>
+              </a>
+
+              <div class="grid-2" style="margin-top: 32px" id="press-grid-2"></div>
+
+              <div class="section-rule"><h2>Ekspor &amp; Regulasi</h2></div>
+              <div class="grid-3" id="ekspor-grid"></div>
+
               <div class="section-rule"><h2>Berita Terbaru</h2></div>
               <div class="grid-3" id="news-grid-1"></div>
 
@@ -1593,9 +1728,6 @@
 
               <div class="grid-3" id="news-grid-2"></div>
 
-              <div class="section-rule"><h2>Alat &amp; Perlengkapan Industri</h2></div>
-              <div class="grid-2" id="large-grid"></div>
-
               <!-- BILLBOARD #2 -->
               <a href="https://fnb.tech" target="_blank" rel="noopener" class="ad-billboard" style="background: linear-gradient(135deg, #0a3d1f 0%, #1a6f3f 50%, #2bb673 100%); color: #fff">
                 <span class="ad-label light">Iklan</span>
@@ -1607,6 +1739,9 @@
                 </div>
                 <div class="ad-cta-pill" style="background: #4ade80; color: #0a0a0a">Pelajari →</div>
               </a>
+
+              <div class="section-rule"><h2>Kelas AEKI</h2></div>
+              <div class="grid-3" id="kelas-grid"></div>
 
               <div class="section-rule"><h2>Panduan Daerah Kopi</h2></div>
               <div class="grid-2" id="guides-grid"></div>
@@ -1681,21 +1816,8 @@
                 </a>
               </div>
 
-              <div class="section-rule"><h2>Siaran Pers Industri</h2></div>
-              <div class="grid-2" id="press-grid-1"></div>
-
-              <a href="https://kopi.online" target="_blank" rel="noopener" class="ad-billboard" style="background: linear-gradient(135deg, #21245b 0%, #3d4a8e 100%); color: #fff">
-                <span class="ad-label light">Iklan</span>
-                <div class="ad-logo-mark">KO</div>
-                <div class="ad-bb-text">
-                  <div class="ad-domain" style="color: #a45d47">kopi.online</div>
-                  <h3 class="ad-headline">Marketplace Kopi Nusantara</h3>
-                  <p class="ad-sub">Platform B2B &amp; B2C terlengkap untuk perdagangan kopi</p>
-                </div>
-                <div class="ad-cta-pill" style="background: #a45d47; color: #fff">Mulai Belanja →</div>
-              </a>
-
-              <div class="grid-2" style="margin-top: 32px" id="press-grid-2"></div>
+              <div class="section-rule"><h2>Alat &amp; Perlengkapan Industri</h2></div>
+              <div class="grid-2" id="large-grid"></div>
             </div>
 
             <!-- FILTERED VIEW -->
@@ -1851,6 +1973,25 @@
               <p class="ad-sb-sub">Original Luwak — sejak dataran tinggi Aceh untuk dunia</p>
               <div class="ad-cta-pill" style="background: #a45d47; color: #fff">Visit →</div>
             </a>
+
+            <a href="https://www.bi.go.id" target="_blank" rel="noopener" class="ad-sidebar" style="background: linear-gradient(135deg, #001e62 0%, #003d82 100%); color: #fff">
+              <span class="ad-label light">Iklan</span>
+              <div class="ad-domain" style="color: #ffd700">bi.go.id</div>
+              <div class="ad-sb-logo">BI</div>
+              <h4 class="ad-sb-title">Stabilitas Perdagangan Kopi</h4>
+              <p class="ad-sb-sub">Dukungan kebijakan moneter untuk eksportir kopi nasional</p>
+              <div class="ad-cta-pill" style="background: #ffd700; color: #001e62">Kebijakan BI</div>
+            </a>
+
+            <a href="https://www.kemendag.go.id" target="_blank" rel="noopener" class="ad-sidebar ad-sidebar--tall" style="background: linear-gradient(180deg, #f4f4f9 0%, #e4e4e7 100%); color: #21245b">
+              <span class="ad-label">Iklan</span>
+              <div class="ad-domain" style="color: #a45d47">kemendag.go.id</div>
+              <div class="ad-sb-logo">KD</div>
+              <h4 class="ad-sb-title">Regulasi Ekspor Kopi</h4>
+              <p class="ad-sb-sub">Update kebijakan tarif, sertifikasi, dan akses pasar internasional</p>
+              <div class="ad-cta-pill" style="background: #21245b; color: #fff">Pelajari Regulasi</div>
+            </a>
+
           </aside>
         </div>
       </div>
@@ -1935,9 +2076,10 @@
         // Secondary source — used for the "Indonesia Specialty Coffee Project" section.
         // CORS is enabled on WordPress REST API by default, so cross-origin works.
         var SPECIALTY_API_BASE = "https://specialtycoffee.id/wp-json/wp/v2";
-        // Catch-all fetch — used for "Berita Terbaru" and "Pengetahuan Kopi".
-        // 50 is enough to fill those two sections with the freshest content.
-        var POOL_SIZE = 50;
+        // Catch-all fetch — used for "Berita Terbaru", "Pengetahuan Kopi", and
+        // "Ekspor & Regulasi" (title-only filter). 100 is the WP REST API per-page
+        // cap; deeper pool gives the title-filter section more chances to match.
+        var POOL_SIZE = 100;
 
         // ============================================================
         // PER-SECTION SEARCH CONFIG
@@ -1967,13 +2109,21 @@
               /\b(gayo|toraja|aceh|lampung|mandailing|mandheling|java|jawa|bali|kintamani|papua|wamena|baliem|lintong|sidikalang|sumatra|sumatera|sulawesi|flores|enrekang|kerinci|temanggung|garut|preanger|priangan|nusa tenggara|ntt|ntb|bajawa|manggarai|bener meriah|takengon|wilayah|daerah|origin|single ?origin|asal|kawasan)\b/i,
             count: 4,
           },
-          // "Siaran Pers Industri" — press, conferences, meetings, expos.
-          // The "world of coffee" term will catch the WoC Jakarta 2025 article.
+          // "Siaran Pers Industri" — fed by WordPress tag "pers & industri" (id 550).
+          // Tag-based filtering is curated by editors, so no regex fallback needed.
           press: {
-            terms: ["konferensi", "world of coffee", "pertemuan", "pers", "pameran", "expo", "asosiasi", "kementerian", "simposium", "kongres", "munas", "rakernas", "workshop", "peluncuran", "launching"],
-            regex:
-              /\b(siaran pers|press release|konferensi|conference|world of coffee|expo|pameran|exhibition|simposium|symposium|summit|forum|kongres|konvensi|seminar|webinar|pertemuan|rapat|munas|rakernas|rakerda|rapim|launching|peluncuran|asosiasi|aeki|aice|kementerian|kemenkeu|kemendag|kemenperin|kementan|delegation|delegasi|kunjungan|workshop|sertifikasi|regulasi|kebijakan|government|pemerintah)\b/i,
+            tag: 550,
             count: 4,
+          },
+          // "Ekspor & Regulasi" — fed by WordPress tag "ekspor & regulasi" (id 551).
+          ekspor: {
+            tag: 551,
+            count: 6,
+          },
+          // "Kelas AEKI" — fed by WordPress tag "kelas AEKI" (id 552).
+          kelas: {
+            tag: 552,
+            count: 3,
           },
         };
 
@@ -1982,7 +2132,7 @@
 
         // Partner logos — URLs hotlinked from aeki-aice.org's media library
         var PARTNERS = [
-          { name: "AEKI - AICE", initials: "AA", cat: "Asosiasi" },
+          { name: "AEKI - AICE", logo: "https://www.aeki-aice.org/wp-content/uploads/2022/09/Compro-AEKI-2022-6_page32_image29_11zon.webp", cat: "Asosiasi" },
           { name: "fnb.tech", logo: "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/2022/09/fnb-1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org", cat: "Mitra Komersial" },
           { name: "fnb.coffee", logo: "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/2025/03/FnB-Coffee-1-300x300.png.bv.webp?bv_host=www.aeki-aice.org", cat: "Mitra Komersial" },
           { name: "specialtycoffee.id", logo: "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/2022/09/isc1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org", cat: "Mitra Komersial" },
@@ -1994,6 +2144,11 @@
           {
             name: "kopiluwak.coffee",
             logo: "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/2026/01/Untitled-design-300x300.webp.bv.webp?bv_host=www.aeki-aice.org",
+            cat: "Mitra Komersial",
+          },
+          {
+            name: "kopi.online",
+            logo: "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kopi.online&size=256",
             cat: "Mitra Komersial",
           },
           { name: "Excelso", logo: "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/2022/09/excelso1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org", cat: "Industri" },
@@ -2097,10 +2252,15 @@
         ];
         var FALLBACK_GLYPHS = ["🌍", "⚖", "📊", "🌱", "☕", "🚢", "🏆", "🌿", "🏛", "📱", "🎓", "🌾"];
 
-        function articleImageStyle(post, idx) {
+        function articleImageTag(post) {
           var img = (post._embedded && post._embedded["wp:featuredmedia"] && post._embedded["wp:featuredmedia"][0] && post._embedded["wp:featuredmedia"][0].source_url) || "";
-          if (img) return "background-image:url('" + escapeHtml(img) + "')";
-          return "background:" + FALLBACK_BGS[idx % FALLBACK_BGS.length];
+          if (!img) return "";
+          return '<img class="article-img-photo" src="' + escapeHtml(img) + '" alt="" loading="lazy" decoding="async" />';
+        }
+        function articleImageBgStyle(post, idx) {
+          var img = (post._embedded && post._embedded["wp:featuredmedia"] && post._embedded["wp:featuredmedia"][0] && post._embedded["wp:featuredmedia"][0].source_url) || "";
+          if (img) return "";
+          return "background:" + FALLBACK_BGS[idx % FALLBACK_BGS.length] + ";";
         }
         function articleImageGlyph(post, idx) {
           var img = (post._embedded && post._embedded["wp:featuredmedia"] && post._embedded["wp:featuredmedia"][0] && post._embedded["wp:featuredmedia"][0].source_url) || "";
@@ -2141,8 +2301,9 @@
             '<div class="article-img" style="aspect-ratio:' +
             ratio +
             ";" +
-            articleImageStyle(post, idx) +
+            articleImageBgStyle(post, idx) +
             '">' +
+            articleImageTag(post) +
             articleImageGlyph(post, idx) +
             "</div>" +
             '<span class="card-eyebrow">' +
@@ -2382,6 +2543,166 @@
         }
 
         // ============================================================
+        // BRAND ASSETS — single source of truth for ad logos + gradients
+        // ============================================================
+        // Each ad on the page (billboard, sidebar, strip-item, leaderboard)
+        // is rewritten at load time using this map. Keyed by URL hostname
+        // (without "www.") so the same brand can use either form in markup.
+        //
+        // Each entry has:
+        //   logo       — image URL (square 256+ recommended)
+        //   bg         — gradient that matches the brand's primary tone
+        //   accent     — accent color used for the domain text + CTA pill
+        //   light      — true if the gradient is dark (text needs to be white)
+        var AEKI_MEDIA = "https://www.aeki-aice.org/wp-content/uploads/al_opt_content/IMAGE/www.aeki-aice.org/wp-content/uploads/";
+        var BRAND_ASSETS = {
+          // — Coffee marketplaces & directories —
+          "fnb.tech": {
+            logo: AEKI_MEDIA + "2022/09/fnb-1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#0a3d1f 0%,#1a6f3f 50%,#2bb673 100%)",
+            accent: "#4ade80", light: true
+          },
+          "fnb.coffee": {
+            logo: AEKI_MEDIA + "2025/03/FnB-Coffee-1-300x300.png.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#0a3d1f 0%,#2bb673 100%)",
+            accent: "#a4e0a8", light: true
+          },
+          "kopi.online": {
+            logo: "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kopi.online&size=256",
+            bg: "linear-gradient(135deg,#3a1e0c 0%,#7a3d1c 50%,#c9722e 100%)",
+            accent: "#f4b76a", light: true
+          },
+          "specialtycoffee.id": {
+            logo: AEKI_MEDIA + "2022/09/isc1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(180deg,#f5f1ea 0%,#e8dcc4 100%)",
+            accent: "#2d5a2d", light: false
+          },
+          // — Premium luwak —
+          "kopiluwak.coffee": {
+            logo: AEKI_MEDIA + "2026/01/Untitled-design-300x300.webp.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#1a1208 0%,#3a2818 100%)",
+            accent: "#d4af37", light: true
+          },
+          "originalluwak.com": {
+            logo: AEKI_MEDIA + "2025/03/Original-Luwak-300x300.png.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(170deg,#f4ede0 0%,#e2d3b8 100%)",
+            accent: "#a45d47", light: false
+          },
+          // — Coffee exporters —
+          "ujangjaya.com": {
+            logo: AEKI_MEDIA + "2022/09/ujang-jaya1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#1a4d1a 0%,#2d7d2d 100%)",
+            accent: "#9bd49b", light: true
+          },
+          "sidikalangcoffee.id": {
+            logo: AEKI_MEDIA + "2022/09/cv-sidikalang-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#1a1a1a 0%,#c8201f 100%)",
+            accent: "#fff", light: true
+          },
+          "arvissanada.co.id": {
+            logo: AEKI_MEDIA + "2022/09/arvis-sanada1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#2c1810 0%,#5a3a22 100%)",
+            accent: "#d4a574", light: true
+          },
+          "excelso.co.id": {
+            logo: AEKI_MEDIA + "2022/09/excelso1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#0d1f12 0%,#2f5a3a 100%)",
+            accent: "#c5a572", light: true
+          },
+          // — Banks & financial —
+          "bri.co.id": {
+            logo: AEKI_MEDIA + "2022/09/bri1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#003d82 0%,#0066cc 100%)",
+            accent: "#ffd700", light: true
+          },
+          "bankmandiri.co.id": {
+            logo: AEKI_MEDIA + "2022/09/mandiri1-300x300.jpg.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#003d6e 0%,#1d4f8c 100%)",
+            accent: "#ffc107", light: true
+          },
+          // — Government & regulatory —
+          "bi.go.id": {
+            logo: AEKI_MEDIA + "2022/11/BI-web-1-300x300.png.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#001e62 0%,#003d82 100%)",
+            accent: "#ffd700", light: true
+          },
+          "kemendag.go.id": {
+            logo: AEKI_MEDIA + "2022/11/kemendag-web-1-300x300.png.bv.webp?bv_host=www.aeki-aice.org",
+            bg: "linear-gradient(135deg,#7a0a0a 0%,#b51c1c 100%)",
+            accent: "#ffd166", light: true
+          }
+        };
+
+        // Extract a normalized hostname from any URL (drops "www.").
+        function brandKey(url) {
+          try {
+            var h = new URL(url, location.origin).hostname.toLowerCase();
+            return h.replace(/^www\./, "");
+          } catch (e) {
+            return null;
+          }
+        }
+
+        // Walk every ad on the page and inject the brand's logo. Where a brand
+        // override exists, also re-apply the gradient + accent colors so a
+        // single source-of-truth governs every ad placement consistently.
+        function applyBrandAssets() {
+          var ads = $$(".ad-billboard, .ad-sidebar, .ad-strip-item, .ad-leaderboard");
+          ads.forEach(function (el) {
+            var key = brandKey(el.getAttribute("href"));
+            if (!key) return;
+            var asset = BRAND_ASSETS[key];
+            if (!asset) return;
+
+            // 1) Re-apply the brand gradient + text color
+            if (asset.bg) {
+              el.style.background = asset.bg;
+              el.style.color = asset.light ? "#fff" : "#1a3a1a";
+            }
+
+            // 2) Inject the actual brand logo image
+            var alt = key;
+            var img = '<img src="' + escapeHtml(asset.logo) + '" alt="' + escapeHtml(alt) + '" loading="lazy">';
+
+            if (el.classList.contains("ad-billboard")) {
+              var mark = el.querySelector(".ad-logo-mark");
+              if (mark) mark.innerHTML = img;
+            } else if (el.classList.contains("ad-sidebar")) {
+              var sb = el.querySelector(".ad-sb-logo");
+              if (sb) sb.innerHTML = img;
+            } else if (el.classList.contains("ad-strip-item")) {
+              if (!el.querySelector(".ad-strip-logo")) {
+                var sLogo = document.createElement("div");
+                sLogo.className = "ad-strip-logo";
+                sLogo.innerHTML = img;
+                el.appendChild(sLogo);
+              }
+            } else if (el.classList.contains("ad-leaderboard")) {
+              if (!el.querySelector(".ad-lb-logo")) {
+                var lbLogo = document.createElement("div");
+                lbLogo.className = "ad-lb-logo";
+                lbLogo.innerHTML = img;
+                var lbText = el.querySelector(".ad-lb-text");
+                if (lbText) el.insertBefore(lbLogo, lbText);
+                else el.insertBefore(lbLogo, el.firstChild);
+              }
+            }
+
+            // 3) Re-color the ad-domain label + CTA pill to use the brand accent
+            var dom = el.querySelector(".ad-domain");
+            if (dom && asset.accent) dom.style.color = asset.accent;
+            var pill = el.querySelector(".ad-cta-pill");
+            if (pill && asset.accent) {
+              pill.style.background = asset.accent;
+              pill.style.color = asset.light ? "#0a0a0a" : "#fff";
+            }
+            // ad-label tone — switch between light/dark
+            var label = el.querySelector(".ad-label");
+            if (label) label.classList.toggle("light", !!asset.light);
+          });
+        }
+
+        // ============================================================
         // FETCH FROM WORDPRESS REST API
         // ============================================================
         function buildUrl(opts) {
@@ -2391,6 +2712,7 @@
           p.set("per_page", String(opts.per_page || POOL_SIZE));
           p.set("_embed", "wp:featuredmedia,wp:term,author");
           if (opts.categories) p.set("categories", String(opts.categories));
+          if (opts.tags) p.set("tags", String(opts.tags));
           if (opts.search) p.set("search", opts.search);
           if (opts.offset) p.set("offset", String(opts.offset));
           return base + "/posts?" + p.toString();
@@ -2489,6 +2811,7 @@
         // ============================================================
         function init() {
           renderPartners();
+          applyBrandAssets();
           fillSkeletons("news-grid-1", 3);
           fillSkeletons("news-grid-2", 3);
           fillSkeletons("large-grid", 2, "16/10");
@@ -2496,6 +2819,8 @@
           fillSkeletons("explainers-grid", 4, "1/1");
           fillSkeletons("press-grid-1", 2, "16/10");
           fillSkeletons("press-grid-2", 2, "16/10");
+          fillSkeletons("ekspor-grid", 6);
+          fillSkeletons("kelas-grid", 3);
 
           // ----------------------------------------------------------
           // FIRE ALL FETCHES IN PARALLEL — every section is fully dynamic.
@@ -2509,7 +2834,9 @@
           //      of how recently the relevant articles were published.
           var pTools = fetchSectionUnion(SECTION_SEARCH.tools);
           var pOrigin = fetchSectionUnion(SECTION_SEARCH.origin);
-          var pPress = fetchSectionUnion(SECTION_SEARCH.press);
+          var pPress = fetchPosts({ tags: SECTION_SEARCH.press.tag, per_page: SECTION_SEARCH.press.count });
+          var pEkspor = fetchPosts({ tags: SECTION_SEARCH.ekspor.tag, per_page: SECTION_SEARCH.ekspor.count });
+          var pKelas = fetchPosts({ tags: SECTION_SEARCH.kelas.tag, per_page: SECTION_SEARCH.kelas.count });
 
           // 5) Indonesia Specialty Coffee Project — fed by specialtycoffee.id
           //    (export, prices, products, coffee industry issues).
@@ -2532,6 +2859,24 @@
             renderInto("press-grid-2", picked.slice(2, 4), 18, { ratio: "16/10" });
           });
 
+          pEkspor.then(function (posts) {
+            var picked = posts.slice(0, SECTION_SEARCH.ekspor.count);
+            if (picked.length) {
+              renderInto("ekspor-grid", picked, 20);
+            } else {
+              document.getElementById("ekspor-grid").innerHTML = emptySection("Ekspor & Regulasi");
+            }
+          });
+
+          pKelas.then(function (posts) {
+            var picked = posts.slice(0, SECTION_SEARCH.kelas.count);
+            if (picked.length) {
+              renderInto("kelas-grid", picked, 30);
+            } else {
+              document.getElementById("kelas-grid").innerHTML = emptySection("Kelas AEKI");
+            }
+          });
+
           pSpecialty.then(function (posts) {
             renderSpecialtyProject(posts);
           });
@@ -2539,10 +2884,10 @@
           // For the catch-all sections (news + explainers), wait until topic
           // sections have resolved so we can dedupe — an article that appears
           // in Siaran Pers should NOT also appear in Berita Terbaru.
-          Promise.all([pLatest, pTools, pOrigin, pPress]).then(function (all) {
+          Promise.all([pLatest, pTools, pOrigin, pPress, pEkspor, pKelas]).then(function (all) {
             LATEST_POSTS = all[0] || [];
             var used = {};
-            [all[1], all[2], all[3]].forEach(function (arr) {
+            [all[1], all[2], all[3], all[4], all[5]].forEach(function (arr) {
               (arr || []).forEach(function (p) {
                 if (p && p.id) used[p.id] = true;
               });
